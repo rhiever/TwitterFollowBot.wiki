@@ -1,0 +1,24 @@
+Welcome to the TwitterFollowBot wiki!
+
+== Install and configuration examples: ==
+Temporarily the documentation is in this [https://docs.google.com/document/d/16hsuixvcz7x2rKpOpZL1uKJhMixqFshYbXCX9XiIoG4/edit?usp=sharing link] (google drive doc).
+
+== Tips and tricks ==
+
+=== Search for a specific word and avoid another specific word ===
+
+Example:
+
+I was retweeting about ''astrophotography'' but didn't want to include tweets with the word ''astrology'' 
+
+ 
+ from TwitterFollowBot import TwitterBot
+ import time
+ my_bot = TwitterBot('config.txt')
+ 
+ hashtags = ['#YearInSpace', '#astrophotography -astrology']
+ 
+ for i in hashtags:
+   print(i)
+   my_bot.auto_rt(i, count=3)
+   time.sleep(60)
