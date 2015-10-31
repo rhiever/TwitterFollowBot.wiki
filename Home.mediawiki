@@ -22,3 +22,12 @@ I was retweeting about ''astrophotography'' but didn't want to include tweets wi
    print(i)
    my_bot.auto_rt(i, count=3)
    time.sleep(60)
+
+
+=== Search and omit a specific user ===
+
+Sometimes, spam prone accounts use random hashtags to get more RT.
+If you want to avoid a specific user:
+
+ hashtags = [ '#webcam -from:@freewebcamsluts' ]
+
